@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sales Appointments: sales, deposits and closing ratio on the calendar</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0f1320; color: #e8ebf3; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 40px 0 6px; }
+  p { margin: 0 0 12px; color: #b6bdd0; }
+  figure { margin: 0 0 28px; }
+  figcaption { font-size: 14px; color: #b6bdd0; margin: 0 0 8px; }
+  img { display: block; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #2a3147; }
+  .phones { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sales Appointments: sales, deposits and closing ratio on the calendar</h1>
+  <p>Test server, invented names and prices. One line above the month and one above every week: total sales, deposits not paid yet, and the closing ratio with its two numbers (sold of appointments that ran). A week where nothing has run yet has no line.</p>
+
+  <h2>Month view</h2>
+  <figure><figcaption>Light.</figcaption><img src="desktop-1440-light-month.png" alt="Month view with the totals lines, light theme"></figure>
+  <figure><figcaption>Close up: the month line and two week lines.</figcaption><img src="desktop-1440-light-closeup.png" alt="Close up of the totals lines, light theme"></figure>
+  <figure><figcaption>Dark.</figcaption><img src="desktop-1440-dark-month.png" alt="Month view with the totals lines, dark theme"></figure>
+  <figure><figcaption>Dark, close up.</figcaption><img src="desktop-1440-dark-closeup.png" alt="Close up of the totals lines, dark theme"></figure>
+  <figure><figcaption>Large monitor.</figcaption><img src="desktop-1920-light-month.png" alt="Month view on a large monitor"></figure>
+  <figure><figcaption>Tablet.</figcaption><img src="tablet-820-light-month.png" alt="Month view on a tablet"></figure>
+
+  <h2>Week view</h2>
+  <figure><figcaption>The same line for the week on screen. Light.</figcaption><img src="desktop-1440-light-week.png" alt="Week view with its totals line, light theme"></figure>
+  <figure><figcaption>Dark.</figcaption><img src="desktop-1440-dark-week.png" alt="Week view with its totals line, dark theme"></figure>
+
+  <h2>Phone</h2>
+  <p>The month's line above the calendar, a one-line version above each week.</p>
+  <div class="phones">
+    <figure><figcaption>Light.</figcaption><img src="phone-390-light-month.png" alt="Phone month calendar with totals, light theme"></figure>
+    <figure><figcaption>Dark.</figcaption><img src="phone-390-dark-month.png" alt="Phone month calendar with totals, dark theme"></figure>
+    <figure><figcaption>A small phone: the week line wraps to two rows.</figcaption><img src="phone-360-light-month.png" alt="Small phone month calendar with totals"></figure>
+  </div>
+</main>
+</body>
+</html>
