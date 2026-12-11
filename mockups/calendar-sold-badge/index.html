@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sales Appointments: SOLD / REJECTED badge</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0f1320; color: #e8ebf3; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 40px 0 6px; }
+  p { margin: 0 0 12px; color: #b6bdd0; }
+  figure { margin: 0 0 28px; }
+  figcaption { font-size: 14px; color: #b6bdd0; margin: 0 0 8px; }
+  img { display: block; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #2a3147; }
+  .phones { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sales Appointments: SOLD / REJECTED badge</h1>
+  <p>Test server, invented names and prices. Sold = a proposal was accepted. Rejected = the latest proposal was rejected. Nothing shows while a proposal is still open.</p>
+
+  <h2>Month view, large monitor</h2>
+  <figure><figcaption>Light. The word after the name, the price on a dark chip.</figcaption><img src="desktop-1920-light-month.png" alt="Month view on a large monitor, light theme"></figure>
+  <figure><figcaption>The full day behind "+3 more".</figcaption><img src="desktop-1920-light-month-expanded.png" alt="Month view with a full day opened"></figure>
+  <figure><figcaption>Dark, in Safari's engine.</figcaption><img src="webkit-desktop-1920-dark-month.png" alt="Month view on a large monitor, dark theme"></figure>
+
+  <h2>Month view, laptop and tablet</h2>
+  <p>Day cells are too narrow for the word here, so a tick or a cross leads the appointment.</p>
+  <figure><figcaption>Laptop, light.</figcaption><img src="desktop-1440-light-month.png" alt="Month view on a laptop, light theme"></figure>
+  <figure><figcaption>Close up.</figcaption><img src="desktop-1440-light-closeup.png" alt="Close up of the laptop month view"></figure>
+  <figure><figcaption>Laptop, dark.</figcaption><img src="desktop-1440-dark-month.png" alt="Month view on a laptop, dark theme"></figure>
+  <figure><figcaption>Tablet.</figcaption><img src="tablet-820-light-month.png" alt="Month view on a tablet"></figure>
+
+  <h2>Week and Day views</h2>
+  <figure><figcaption>Week, light.</figcaption><img src="desktop-1440-light-week.png" alt="Week view, light theme"></figure>
+  <figure><figcaption>Week, dark.</figcaption><img src="desktop-1440-dark-week.png" alt="Week view, dark theme"></figure>
+  <figure><figcaption>Day.</figcaption><img src="desktop-1440-light-day.png" alt="Day view"></figure>
+
+  <h2>Phone</h2>
+  <div class="phones">
+    <figure><figcaption>Month, light.</figcaption><img src="phone-390-light-month.png" alt="Phone month view, light"></figure>
+    <figure><figcaption>A day opened.</figcaption><img src="phone-390-light-day-panel.png" alt="Phone day panel"></figure>
+    <figure><figcaption>Day list.</figcaption><img src="phone-390-light-list.png" alt="Phone day list"></figure>
+    <figure><figcaption>Month, dark.</figcaption><img src="phone-390-dark-month.png" alt="Phone month view, dark"></figure>
+    <figure><figcaption>Day list, dark.</figcaption><img src="phone-390-dark-list.png" alt="Phone day list, dark"></figure>
+    <figure><figcaption>Safari's engine, light.</figcaption><img src="webkit-iphone-light-month.png" alt="iPhone month view in Safari's engine"></figure>
+    <figure><figcaption>Safari's engine, dark.</figcaption><img src="webkit-iphone-dark-day-panel.png" alt="iPhone day panel in Safari's engine, dark"></figure>
+  </div>
+</main>
+</body>
+</html>
